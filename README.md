@@ -1,6 +1,6 @@
 ### Hey 👋
 
-Moi, c'est Arthur, développeur logiciel français passionné par la programmation et le développement de jeux vidéo.
+Moi, c'est Arthur, développeur logiciel, français, passionné par la programmation et le développement de jeux vidéo.
 
 Technologies que j’utilise le plus actuellement : Python, C++ et SQL.
 
