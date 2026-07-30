@@ -22,7 +22,7 @@ Technologies que j’utilise le plus actuellement : Python, C++ et SQL.
 
 ---
 ### 🚀 Technologies que j’explore actuellement :
-[![Learning](https://skillicons.dev/icons?i=js,vue,figma,docker,jenkins)](https://skillicons.dev)
+[![Learning](https://skillicons.dev/icons?i=docker,jenkins,rust)](https://skillicons.dev)
 
 ---
 ### 🎯 Objectifs :
